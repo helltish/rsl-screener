@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RSL Rotation Screener</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>RSL Rotation Screener</h1>
+    <p class="sub">S&amp;P 500 ranked by daily Levy RSL (close / 130-day average). Updated every US trading
+      day before the open.</p>
+    <p id="data-info" class="info">Loading data…</p>
+  </header>
+
+  <main>
+    <section class="card controls">
+      <div class="field grow">
+        <label for="tickers">My current tickers (comma-separated)</label>
+        <input id="tickers" type="text" placeholder="e.g. MRNA, SN, BIIB, NVDA" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="field">
+        <label for="topn">Swap when outside top</label>
+        <input id="topn" type="number" min="1" max="500" step="1" value="25">
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>My positions</h2>
+      <div id="summary" class="summary"></div>
+      <div class="table-wrap">
+        <table id="mine">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="table-head">
+        <h2>Full ranking</h2>
+        <div class="legend">
+          <span class="chip held">held – hold</span>
+          <span class="chip out">held – swap out</span>
+          <span class="chip buy">suggested buy</span>
+          <button id="download" type="button">Download .tsv</button>
+        </div>
+      </div>
+      <div class="table-wrap tall">
+        <table id="full">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      <p>"Days in top N", entry/exit and performance describe each ticker's most recent stretch inside the top N:
+        the ongoing one if it is in the top N today, otherwise its last completed one (performance measured
+        from entry to exit). <b>*</b> = the stretch already began before the start of the ~1.5-year history,
+        so the real entry is earlier. "never" = not in the top N at any point in that history.
+        Relative performance = ticker minus SPY over the same stretch. Not investment advice.</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

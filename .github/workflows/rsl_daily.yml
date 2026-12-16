@@ -1,0 +1,91 @@
+name: Daily RSL ranking + deploy page
+
+on:
+  schedule:
+    # 08:20 New York time, Mon-Fri, ~70 min before the 09:30 open (GitHub often starts
+    # scheduled runs late, so there is slack). Cron is UTC and has no daylight saving,
+    # so both times are listed; the "gate" step below keeps only the one that is
+    # 08:20 in New York on that day (12:20 UTC in summer/EDT, 13:20 UTC in winter/EST).
+    - cron: "20 12 * * 1-5"
+    - cron: "20 13 * * 1-5"
+  workflow_dispatch:        # "Run workflow" button: rebuild data now
+  push:
+    branches: [main]
+    paths: ["docs/**", ".github/workflows/**"]   # page edits: redeploy without rebuilding data
+
+permissions:
+  contents: write           # commit the new data files
+  pages: write
+  id-token: write
+
+concurrency:
+  group: rsl-daily
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Decide whether to rebuild the data
+        id: gate
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            echo "build=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "build=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          offset=$(TZ=America/New_York date +%z)   # -0400 = EDT (summer), -0500 = EST (winter)
+          cron="${{ github.event.schedule }}"
+          if { [ "$offset" = "-0400" ] && [ "$cron" = "20 12 * * 1-5" ]; } || \
+             { [ "$offset" = "-0500" ] && [ "$cron" = "20 13 * * 1-5" ]; }; then
+            echo "build=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Not 08:20 in New York for this cron entry - skipping."
+            echo "build=skip" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.build != 'skip'
+
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.build == 'true'
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        if: steps.gate.outputs.build == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Build RSL data
+        if: steps.gate.outputs.build == 'true'
+        run: python scripts/build_rsl_data.py
+
+      - name: Commit data
+        if: steps.gate.outputs.build == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data archive
+          if git diff --cached --quiet; then
+            echo "No data changes."
+          else
+            git commit -m "RSL data $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+        if: steps.gate.outputs.build != 'skip'
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.gate.outputs.build != 'skip'
+        with:
+          path: docs
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        if: steps.gate.outputs.build != 'skip'
