@@ -15,10 +15,10 @@ rank	ticker	name	sector	RSL
 14	P	Everpure	Information Technology	1.1801
 15	LH	Labcorp	Health Care	1.1755
 16	CDW	CDW Corporation	Information Technology	1.1744
-17	TKO	TKO Group Holdings	Communication Services	1.1705
-18	A	Agilent Technologies	Health Care	1.1653
-19	RVTY	Revvity	Health Care	1.1629
-20	DIS	Walt Disney Company (The)	Communication Services	1.1628
+17	DIS	Walt Disney Company (The)	Communication Services	1.1717
+18	TKO	TKO Group Holdings	Communication Services	1.1705
+19	A	Agilent Technologies	Health Care	1.1653
+20	RVTY	Revvity	Health Care	1.1629
 21	MSI	Motorola Solutions	Information Technology	1.1607
 22	EW	Edwards Lifesciences	Health Care	1.1537
 23	DLTR	Dollar Tree	Consumer Staples	1.147
@@ -45,9 +45,9 @@ rank	ticker	name	sector	RSL
 44	TSN	Tyson Foods	Consumer Staples	1.1172
 45	DPZ	Domino's	Consumer Discretionary	1.1154
 46	ALLE	Allegion	Industrials	1.1143
-47	CME	CME Group	Financials	1.112
-48	AMT	American Tower	Real Estate	1.1111
-49	ICE	Intercontinental Exchange	Financials	1.1108
+47	ICE	Intercontinental Exchange	Financials	1.114
+48	CME	CME Group	Financials	1.112
+49	AMT	American Tower	Real Estate	1.1111
 50	AWK	American Water Works	Utilities	1.1108
 51	ULTA	Ulta Beauty	Consumer Discretionary	1.1107
 52	GEN	Gen Digital	Information Technology	1.11
@@ -289,43 +289,43 @@ rank	ticker	name	sector	RSL
 288	OTIS	Otis Worldwide	Industrials	0.9543
 289	JKHY	Jack Henry & Associates	Financials	0.9535
 290	GE	GE Aerospace	Industrials	0.9534
-291	OKE	Oneok	Energy	0.9528
-292	PH	Parker Hannifin	Industrials	0.9526
-293	JBL	Jabil	Information Technology	0.9525
-294	IRM	Iron Mountain	Real Estate	0.9519
-295	CBRE	CBRE Group	Real Estate	0.9515
-296	MKC	McCormick & Company	Consumer Staples	0.9512
-297	CSX	CSX Corporation	Industrials	0.9495
-298	BXP	BXP, Inc.	Real Estate	0.9494
-299	PODD	Insulet Corporation	Health Care	0.9493
-300	APD	Air Products	Materials	0.9491
-301	NSC	Norfolk Southern	Industrials	0.9485
-302	JCI	Johnson Controls	Industrials	0.9481
-303	ZBRA	Zebra Technologies	Information Technology	0.9475
-304	PWR	Quanta Services	Industrials	0.947
-305	MAA	Mid-America Apartment Communities	Real Estate	0.9464
-306	DOV	Dover Corporation	Industrials	0.9463
-307	DE	Deere & Company	Industrials	0.9463
-308	PFE	Pfizer	Health Care	0.9461
-309	DAL	Delta Air Lines	Industrials	0.9457
-310	ETR	Entergy	Utilities	0.9435
-311	AIG	American International Group	Financials	0.9428
-312	MPC	Marathon Petroleum	Energy	0.9409
-313	FRT	Federal Realty Investment Trust	Real Estate	0.9408
-314	SYY	Sysco	Consumer Staples	0.9396
-315	AFL	Aflac	Financials	0.9393
-316	IFF	International Flavors & Fragrances	Materials	0.9392
-317	SYK	Stryker Corporation	Health Care	0.9389
-318	PPL	PPL Corporation	Utilities	0.9385
-319	FDX	FedEx	Industrials	0.9384
-320	ADSK	Autodesk	Information Technology	0.9366
-321	DLR	Digital Realty	Real Estate	0.9364
-322	PM	Philip Morris International	Consumer Staples	0.9361
-323	VICI	Vici Properties	Real Estate	0.935
-324	LUV	Southwest Airlines	Industrials	0.9343
-325	PLD	Prologis	Real Estate	0.9334
-326	NEM	Newmont	Materials	0.9327
-327	CPT	Camden Property Trust	Real Estate	0.9316
+291	VICI	Vici Properties	Real Estate	0.9532
+292	OKE	Oneok	Energy	0.9528
+293	PH	Parker Hannifin	Industrials	0.9526
+294	JBL	Jabil	Information Technology	0.9525
+295	IRM	Iron Mountain	Real Estate	0.9519
+296	CBRE	CBRE Group	Real Estate	0.9515
+297	MKC	McCormick & Company	Consumer Staples	0.9512
+298	CSX	CSX Corporation	Industrials	0.9495
+299	BXP	BXP, Inc.	Real Estate	0.9494
+300	PODD	Insulet Corporation	Health Care	0.9493
+301	AIG	American International Group	Financials	0.9492
+302	APD	Air Products	Materials	0.9491
+303	NSC	Norfolk Southern	Industrials	0.9485
+304	JCI	Johnson Controls	Industrials	0.9481
+305	ZBRA	Zebra Technologies	Information Technology	0.9475
+306	PWR	Quanta Services	Industrials	0.947
+307	MAA	Mid-America Apartment Communities	Real Estate	0.9464
+308	DOV	Dover Corporation	Industrials	0.9463
+309	DE	Deere & Company	Industrials	0.9463
+310	PFE	Pfizer	Health Care	0.9461
+311	DAL	Delta Air Lines	Industrials	0.9457
+312	ETR	Entergy	Utilities	0.9435
+313	CPT	Camden Property Trust	Real Estate	0.9418
+314	PLD	Prologis	Real Estate	0.9412
+315	MPC	Marathon Petroleum	Energy	0.9409
+316	FRT	Federal Realty Investment Trust	Real Estate	0.9408
+317	SYY	Sysco	Consumer Staples	0.9396
+318	AFL	Aflac	Financials	0.9393
+319	IFF	International Flavors & Fragrances	Materials	0.9392
+320	SYK	Stryker Corporation	Health Care	0.9389
+321	PPL	PPL Corporation	Utilities	0.9385
+322	FDX	FedEx	Industrials	0.9384
+323	ADSK	Autodesk	Information Technology	0.9366
+324	DLR	Digital Realty	Real Estate	0.9364
+325	PM	Philip Morris International	Consumer Staples	0.9361
+326	LUV	Southwest Airlines	Industrials	0.9343
+327	NEM	Newmont	Materials	0.9327
 328	BEN	Franklin Resources	Financials	0.9304
 329	CDNS	Cadence Design Systems	Information Technology	0.9302
 330	EOG	EOG Resources	Energy	0.9294
@@ -399,16 +399,16 @@ rank	ticker	name	sector	RSL
 398	TT	Trane Technologies	Industrials	0.8707
 399	UNH	UnitedHealth Group	Health Care	0.8684
 400	ROST	Ross Stores	Consumer Discretionary	0.8676
-401	GIS	General Mills	Consumer Staples	0.8663
-402	JPM	JPMorgan Chase	Financials	0.865
-403	NTRS	Northern Trust	Financials	0.8635
-404	SKYD	Skydance	Communication Services	0.8625
-405	Q	Qnity Electronics	Information Technology	0.8611
-406	STT	State Street Corporation	Financials	0.8585
-407	SW	Smurfit Westrock	Materials	0.8584
-408	FANG	Diamondback Energy	Energy	0.8577
-409	OXY	Occidental Petroleum	Energy	0.8567
-410	TROW	T. Rowe Price	Financials	0.8551
+401	TROW	T. Rowe Price	Financials	0.8672
+402	GIS	General Mills	Consumer Staples	0.8663
+403	JPM	JPMorgan Chase	Financials	0.865
+404	NTRS	Northern Trust	Financials	0.8635
+405	SKYD	Skydance	Communication Services	0.8625
+406	Q	Qnity Electronics	Information Technology	0.8611
+407	STT	State Street Corporation	Financials	0.8585
+408	SW	Smurfit Westrock	Materials	0.8584
+409	FANG	Diamondback Energy	Energy	0.8577
+410	OXY	Occidental Petroleum	Energy	0.8567
 411	HPE	Hewlett Packard Enterprise	Information Technology	0.8514
 412	DOW	Dow Inc.	Materials	0.8476
 413	XYL	Xylem Inc.	Industrials	0.8472
@@ -427,7 +427,7 @@ rank	ticker	name	sector	RSL
 426	GL	Globe Life	Financials	0.8356
 427	EXPE	Expedia Group	Consumer Discretionary	0.8354
 428	ODFL	Old Dominion	Industrials	0.8352
-429	LULU	Lululemon Athletica	Consumer Discretionary	0.8339
+429	LULU	Lululemon Athletica	Consumer Discretionary	0.834
 430	ORCL	Oracle Corporation	Information Technology	0.8339
 431	HAL	Halliburton	Energy	0.8321
 432	LII	Lennox International	Industrials	0.831
