@@ -64,9 +64,9 @@ rank	ticker	name	sector	RSL
 63	DHR	Danaher Corporation	Health Care	1.1161
 64	AKAM	Akamai Technologies	Information Technology	1.1156
 65	CPRT	Copart	Industrials	1.1133
-66	ALLE	Allegion	Industrials	1.1119
-67	ROP	Roper Technologies	Information Technology	1.1116
-68	AVGO	Broadcom	Information Technology	1.1102
+66	AVGO	Broadcom	Information Technology	1.1123
+67	ALLE	Allegion	Industrials	1.1119
+68	ROP	Roper Technologies	Information Technology	1.1116
 69	VTRS	Viatris	Health Care	1.1072
 70	LDOS	Leidos	Industrials	1.107
 71	CAH	Cardinal Health	Health Care	1.1049
@@ -274,44 +274,44 @@ rank	ticker	name	sector	RSL
 273	CNP	CenterPoint Energy	Utilities	0.9855
 274	O	Realty Income	Real Estate	0.9854
 275	AEP	American Electric Power	Utilities	0.9848
-276	DXCM	Dexcom	Health Care	0.9843
-277	AMD	Advanced Micro Devices	Information Technology	0.9835
-278	XOM	ExxonMobil	Energy	0.9834
-279	UNP	Union Pacific Corporation	Industrials	0.9827
-280	EFX	Equifax	Industrials	0.9825
-281	EXC	Exelon	Utilities	0.9823
-282	PCG	PG&E Corporation	Utilities	0.9817
-283	JCI	Johnson Controls	Industrials	0.9817
-284	CBRE	CBRE Group	Real Estate	0.9814
-285	PNW	Pinnacle West Capital	Utilities	0.9812
-286	KMB	Kimberly-Clark	Consumer Staples	0.9812
-287	DE	Deere & Company	Industrials	0.9808
-288	CDNS	Cadence Design Systems	Information Technology	0.9806
-289	DAL	Delta Air Lines	Industrials	0.9796
-290	APD	Air Products	Materials	0.9792
-291	ESS	Essex Property Trust	Real Estate	0.9788
-292	AON	Aon plc	Financials	0.9786
-293	BXP	BXP, Inc.	Real Estate	0.9779
-294	INCY	Incyte	Health Care	0.9778
-295	NRG	NRG Energy	Utilities	0.9773
-296	APA	APA Corporation	Energy	0.9767
-297	KHC	Kraft Heinz	Consumer Staples	0.9765
-298	IRM	Iron Mountain	Real Estate	0.9762
-299	CNC	Centene Corporation	Health Care	0.9759
-300	FDX	FedEx	Industrials	0.9757
-301	ORLY	O'Reilly Automotive	Consumer Discretionary	0.9751
-302	CSX	CSX Corporation	Industrials	0.975
-303	AIG	American International Group	Financials	0.9749
-304	DOV	Dover Corporation	Industrials	0.9748
-305	PODD	Insulet Corporation	Health Care	0.974
-306	FE	FirstEnergy	Utilities	0.9734
-307	DTE	DTE Energy	Utilities	0.9732
+276	JCI	Johnson Controls	Industrials	0.9845
+277	DXCM	Dexcom	Health Care	0.9843
+278	AMD	Advanced Micro Devices	Information Technology	0.9835
+279	XOM	ExxonMobil	Energy	0.9834
+280	UNP	Union Pacific Corporation	Industrials	0.9827
+281	EFX	Equifax	Industrials	0.9825
+282	EXC	Exelon	Utilities	0.9823
+283	DTE	DTE Energy	Utilities	0.9822
+284	PCG	PG&E Corporation	Utilities	0.9817
+285	CBRE	CBRE Group	Real Estate	0.9814
+286	PNW	Pinnacle West Capital	Utilities	0.9812
+287	KMB	Kimberly-Clark	Consumer Staples	0.9812
+288	DE	Deere & Company	Industrials	0.9808
+289	CDNS	Cadence Design Systems	Information Technology	0.9806
+290	DAL	Delta Air Lines	Industrials	0.9796
+291	APD	Air Products	Materials	0.9792
+292	ESS	Essex Property Trust	Real Estate	0.9788
+293	AON	Aon plc	Financials	0.9786
+294	BXP	BXP, Inc.	Real Estate	0.9779
+295	INCY	Incyte	Health Care	0.9778
+296	NRG	NRG Energy	Utilities	0.9773
+297	APA	APA Corporation	Energy	0.9767
+298	KHC	Kraft Heinz	Consumer Staples	0.9765
+299	IRM	Iron Mountain	Real Estate	0.9762
+300	CNC	Centene Corporation	Health Care	0.9759
+301	FDX	FedEx	Industrials	0.9757
+302	CSX	CSX Corporation	Industrials	0.9751
+303	ORLY	O'Reilly Automotive	Consumer Discretionary	0.9751
+304	AIG	American International Group	Financials	0.9749
+305	DOV	Dover Corporation	Industrials	0.9748
+306	PODD	Insulet Corporation	Health Care	0.974
+307	FE	FirstEnergy	Utilities	0.9734
 308	HSY	Hershey Company (The)	Consumer Staples	0.9731
 309	ATO	Atmos Energy	Utilities	0.9729
 310	JNJ	Johnson & Johnson	Health Care	0.9721
 311	F	Ford Motor Company	Consumer Discretionary	0.9706
 312	MSFT	Microsoft	Information Technology	0.97
-313	HONA	Honeywell Aerospace	Industrials	0.9697
+313	HONA	Honeywell Aerospace	Industrials	0.9698
 314	OTIS	Otis Worldwide	Industrials	0.9696
 315	ADI	Analog Devices	Information Technology	0.9694
 316	REG	Regency Centers	Real Estate	0.9693
