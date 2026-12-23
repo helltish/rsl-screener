@@ -103,6 +103,42 @@ def download_closes(tickers: list, start: datetime.date, end: datetime.date):
     return closes, pending
 
 
+def fill_missing_days(closes: dict, now_ny: datetime.datetime) -> list:
+    """Yahoo's DAILY series occasionally skips a recent trading day that its intraday data
+    does have (seen for 2026-12-22: hourly/5-minute SPY bars existed, the daily bar didn't, for
+    every ticker). Compare SPY's daily dates with its hourly dates over the last ~10 days, and
+    rebuild any completed session missing from the daily data from the last hourly close of that
+    day, for every ticker. Returns the dates that were filled in."""
+    spy_h = _close_frame(yf.download(BENCHMARK, period="10d", interval="1h", auto_adjust=True,
+                                     progress=False), [BENCHMARK])
+    if spy_h.empty:
+        return []
+    daily_days = set(closes[BENCHMARK].index.date)
+    missing = sorted({d for d in spy_h.index.date if d not in daily_days
+                      and (d < now_ny.date() or now_ny.time() >= datetime.time(16, 0))})
+    if not missing:
+        return []
+    print(f"Daily data is missing completed session(s) {', '.join(map(str, missing))} - "
+          f"rebuilding them from hourly bars...")
+    tickers = list(closes)
+    hourly = yf.download(tickers, period="10d", interval="1h", auto_adjust=True, threads=True, progress=False)
+    h = hourly["Close"] if isinstance(hourly.columns, pd.MultiIndex) else hourly[["Close"]]
+    h.index = pd.to_datetime(h.index)
+    if h.index.tz is not None:
+        h.index = h.index.tz_convert(NY).tz_localize(None)
+    for d in missing:
+        day_rows = h[h.index.date == d]
+        if day_rows.empty:
+            continue
+        last_close = day_rows.ffill().iloc[-1]
+        ts = pd.Timestamp(d)
+        for t in tickers:
+            v = last_close.get(t)
+            if v is not None and not pd.isna(v) and ts not in closes[t].index:
+                closes[t] = pd.concat([closes[t], pd.Series([float(v)], index=[ts])]).sort_index()
+    return missing
+
+
 def main() -> int:
     now_ny = datetime.datetime.now(NY)
     today_ny = now_ny.date()
@@ -120,6 +156,12 @@ def main() -> int:
     if BENCHMARK not in closes:
         print(f"error: no data for benchmark {BENCHMARK}", file=sys.stderr)
         return 1
+
+    try:
+        filled = fill_missing_days(closes, now_ny)
+    except Exception as exc:  # never let the repair step break the daily run
+        print(f"warning: could not check for missing daily bars ({exc})")
+        filled = []
 
     if now_ny.time() < datetime.time(16, 0):
         cutoff = pd.Timestamp(today_ny)
@@ -169,6 +211,7 @@ def main() -> int:
         "benchmark": BENCHMARK,
         "universe_size": len(tickers),
         "no_data": failed,
+        "filled_from_hourly": [str(d) for d in filled],
         "dates": [d.strftime("%Y-%m-%d") for d in days],
         "spy": [round(float(v), 3) for v in spy.reindex(days).values],
         "tickers": records,
