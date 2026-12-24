@@ -34,7 +34,7 @@ rank	ticker	name	sector	RSL
 33	ROIV	Roivant Sciences	Health Care	1.1509
 34	FOXA	Fox Corporation (Class A)	Communication Services	1.1486
 35	CME	CME Group	Financials	1.1486
-36	FOX	Fox Corporation (Class B)	Communication Services	1.1481
+36	FOX	Fox Corporation (Class B)	Communication Services	1.148
 37	VRSN	Verisign	Information Technology	1.1479
 38	META	Meta Platforms	Communication Services	1.1464
 39	CRWD	CrowdStrike	Information Technology	1.1457
@@ -61,7 +61,7 @@ rank	ticker	name	sector	RSL
 60	DRI	Darden Restaurants	Consumer Discretionary	1.1303
 61	CMCSA	Comcast	Communication Services	1.1293
 62	UHS	Universal Health Services	Health Care	1.1269
-63	CPRT	Copart	Industrials	1.1244
+63	CPRT	Copart	Industrials	1.1245
 64	RKT	Rocket Companies	Financials	1.1243
 65	MRSH	Marsh McLennan	Financials	1.1201
 66	VRSK	Verisk Analytics	Industrials	1.1171
@@ -78,11 +78,11 @@ rank	ticker	name	sector	RSL
 77	TSN	Tyson Foods	Consumer Staples	1.1081
 78	WELL	Welltower	Real Estate	1.1073
 79	DG	Dollar General	Consumer Staples	1.106
-80	GEHC	GE HealthCare	Health Care	1.1043
-81	LNG	Cheniere Energy	Energy	1.1038
-82	LDOS	Leidos	Industrials	1.1037
-83	VZ	Verizon	Communication Services	1.103
-84	DHR	Danaher Corporation	Health Care	1.1027
+80	DHR	Danaher Corporation	Health Care	1.1045
+81	GEHC	GE HealthCare	Health Care	1.1043
+82	LNG	Cheniere Energy	Energy	1.1038
+83	LDOS	Leidos	Industrials	1.1037
+84	VZ	Verizon	Communication Services	1.103
 85	AJG	Arthur J. Gallagher & Co.	Financials	1.1004
 86	AKAM	Akamai Technologies	Information Technology	1.0995
 87	VTRS	Viatris	Health Care	1.0991
@@ -138,7 +138,7 @@ rank	ticker	name	sector	RSL
 137	ECL	Ecolab	Materials	1.0656
 138	GNRC	Generac	Industrials	1.0651
 139	VEEV	Veeva Systems	Health Care	1.0639
-140	TSLA	Tesla, Inc.	Consumer Discretionary	1.0638
+140	TSLA	Tesla, Inc.	Consumer Discretionary	1.0639
 141	EMR	Emerson Electric	Industrials	1.0617
 142	GE	GE Aerospace	Industrials	1.0605
 143	MLM	Martin Marietta Materials	Materials	1.06
@@ -181,34 +181,34 @@ rank	ticker	name	sector	RSL
 180	TXN	Texas Instruments	Information Technology	1.0419
 181	CTSH	Cognizant	Information Technology	1.0409
 182	AAPL	Apple Inc.	Information Technology	1.039
-183	GDDY	GoDaddy	Information Technology	1.0386
-184	EG	Everest Group	Financials	1.0385
-185	LOW	Lowe's	Consumer Discretionary	1.0383
-186	CL	Colgate-Palmolive	Consumer Staples	1.0383
-187	WMB	Williams Companies	Energy	1.0382
-188	SOLV	Solventum	Health Care	1.0376
-189	DUK	Duke Energy	Utilities	1.0374
-190	ROL	Rollins, Inc.	Industrials	1.0373
-191	FAST	Fastenal	Industrials	1.0372
-192	WRB	W. R. Berkley Corporation	Financials	1.0371
-193	ALL	Allstate	Financials	1.0365
-194	ARES	Ares Management	Financials	1.0364
-195	OKE	Oneok	Energy	1.0362
-196	BBY	Best Buy	Consumer Discretionary	1.0361
-197	EQIX	Equinix	Real Estate	1.0361
-198	VMC	Vulcan Materials Company	Materials	1.0355
-199	CVX	Chevron Corporation	Energy	1.0353
-200	SWKS	Skyworks Solutions	Information Technology	1.0345
-201	LHX	L3Harris	Industrials	1.0342
-202	KIM	Kimco Realty	Real Estate	1.0338
-203	ABT	Abbott Laboratories	Health Care	1.0325
-204	NDSN	Nordson Corporation	Industrials	1.0323
-205	WST	West Pharmaceutical Services	Health Care	1.0322
-206	PEP	PepsiCo	Consumer Staples	1.0312
-207	VTR	Ventas	Real Estate	1.0311
-208	MDT	Medtronic	Health Care	1.0307
-209	PGR	Progressive Corporation	Financials	1.0305
-210	VST	Vistra Corp.	Utilities	1.0302
+183	MDT	Medtronic	Health Care	1.0387
+184	GDDY	GoDaddy	Information Technology	1.0386
+185	EG	Everest Group	Financials	1.0385
+186	LOW	Lowe's	Consumer Discretionary	1.0383
+187	CL	Colgate-Palmolive	Consumer Staples	1.0383
+188	WMB	Williams Companies	Energy	1.0382
+189	SOLV	Solventum	Health Care	1.0376
+190	DUK	Duke Energy	Utilities	1.0374
+191	ROL	Rollins, Inc.	Industrials	1.0373
+192	FAST	Fastenal	Industrials	1.0371
+193	WRB	W. R. Berkley Corporation	Financials	1.0371
+194	ALL	Allstate	Financials	1.0365
+195	ARES	Ares Management	Financials	1.0364
+196	OKE	Oneok	Energy	1.0362
+197	BBY	Best Buy	Consumer Discretionary	1.0361
+198	EQIX	Equinix	Real Estate	1.0361
+199	VMC	Vulcan Materials Company	Materials	1.0355
+200	CVX	Chevron Corporation	Energy	1.0353
+201	SWKS	Skyworks Solutions	Information Technology	1.0345
+202	LHX	L3Harris	Industrials	1.0342
+203	KIM	Kimco Realty	Real Estate	1.0338
+204	ABT	Abbott Laboratories	Health Care	1.0325
+205	NDSN	Nordson Corporation	Industrials	1.0323
+206	WST	West Pharmaceutical Services	Health Care	1.0322
+207	VST	Vistra Corp.	Utilities	1.0318
+208	PEP	PepsiCo	Consumer Staples	1.0312
+209	VTR	Ventas	Real Estate	1.0311
+210	PGR	Progressive Corporation	Financials	1.0305
 211	SPG	Simon Property Group	Real Estate	1.0301
 212	BSX	Boston Scientific	Health Care	1.0298
 213	BLK	BlackRock	Financials	1.0287
@@ -228,17 +228,17 @@ rank	ticker	name	sector	RSL
 227	STZ	Constellation Brands	Consumer Staples	1.0195
 228	KDP	Keurig Dr Pepper	Consumer Staples	1.019
 229	PEG	Public Service Enterprise Group	Utilities	1.0183
-230	SHW	Sherwin-Williams	Materials	1.0168
-231	WAB	Wabtec	Industrials	1.0165
-232	ACGL	Arch Capital Group	Financials	1.0152
-233	PPG	PPG Industries	Materials	1.0151
-234	HWM	Howmet Aerospace	Industrials	1.0145
-235	D	Dominion Energy	Utilities	1.0138
-236	MDLZ	Mondelez International	Consumer Staples	1.0137
-237	HD	Home Depot (The)	Consumer Discretionary	1.0137
-238	HST	Host Hotels & Resorts	Real Estate	1.0136
-239	LIN	Linde plc	Materials	1.0134
-240	CINF	Cincinnati Financial	Financials	1.0125
+230	CINF	Cincinnati Financial	Financials	1.0178
+231	SHW	Sherwin-Williams	Materials	1.0168
+232	WAB	Wabtec	Industrials	1.0165
+233	ACGL	Arch Capital Group	Financials	1.0152
+234	PPG	PPG Industries	Materials	1.015
+235	HWM	Howmet Aerospace	Industrials	1.0145
+236	D	Dominion Energy	Utilities	1.0138
+237	MDLZ	Mondelez International	Consumer Staples	1.0137
+238	HD	Home Depot (The)	Consumer Discretionary	1.0137
+239	HST	Host Hotels & Resorts	Real Estate	1.0136
+240	LIN	Linde plc	Materials	1.0134
 241	JBL	Jabil	Information Technology	1.0122
 242	MAS	Masco	Industrials	1.0119
 243	CMS	CMS Energy	Utilities	1.0106
@@ -250,12 +250,12 @@ rank	ticker	name	sector	RSL
 249	EVRG	Evergy	Utilities	1.0093
 250	AEE	Ameren	Utilities	1.0084
 251	EIX	Edison International	Utilities	1.0074
-252	AOS	A. O. Smith	Industrials	1.0059
-253	NEE	NextEra Energy	Utilities	1.0055
-254	DTE	DTE Energy	Utilities	1.0055
-255	LNT	Alliant Energy	Utilities	1.0052
-256	AME	Ametek	Industrials	1.0039
-257	RL	Ralph Lauren Corporation	Consumer Discretionary	1.0036
+252	RL	Ralph Lauren Corporation	Consumer Discretionary	1.0062
+253	AOS	A. O. Smith	Industrials	1.0059
+254	NEE	NextEra Energy	Utilities	1.0055
+255	DTE	DTE Energy	Utilities	1.0055
+256	LNT	Alliant Energy	Utilities	1.0052
+257	AME	Ametek	Industrials	1.0039
 258	IEX	IDEX Corporation	Industrials	1.0033
 259	ESS	Essex Property Trust	Real Estate	1.0028
 260	IRM	Iron Mountain	Real Estate	1.0028
@@ -281,7 +281,7 @@ rank	ticker	name	sector	RSL
 280	PH	Parker Hannifin	Industrials	0.9958
 281	JKHY	Jack Henry & Associates	Financials	0.9953
 282	BF-B	Brown–Forman	Consumer Staples	0.9946
-283	TRMB	Trimble Inc.	Information Technology	0.9945
+283	TRMB	Trimble Inc.	Information Technology	0.9944
 284	CSX	CSX Corporation	Industrials	0.9941
 285	EFX	Equifax	Industrials	0.9926
 286	JCI	Johnson Controls	Industrials	0.9922
@@ -304,9 +304,9 @@ rank	ticker	name	sector	RSL
 303	FE	FirstEnergy	Utilities	0.9849
 304	MAA	Mid-America Apartment Communities	Real Estate	0.9836
 305	LUV	Southwest Airlines	Industrials	0.9826
-306	BXP	BXP, Inc.	Real Estate	0.9817
-307	PNW	Pinnacle West Capital	Utilities	0.9808
-308	APH	Amphenol	Information Technology	0.9803
+306	APH	Amphenol	Information Technology	0.9822
+307	BXP	BXP, Inc.	Real Estate	0.9817
+308	PNW	Pinnacle West Capital	Utilities	0.9808
 309	ZBRA	Zebra Technologies	Information Technology	0.98
 310	PFE	Pfizer	Health Care	0.9798
 311	SNPS	Synopsys	Information Technology	0.9798
@@ -400,8 +400,8 @@ rank	ticker	name	sector	RSL
 399	XYL	Xylem Inc.	Industrials	0.913
 400	AXON	Axon Enterprise	Industrials	0.9125
 401	PHM	PulteGroup	Consumer Discretionary	0.9115
-402	FANG	Diamondback Energy	Energy	0.911
-403	MCHP	Microchip Technology	Information Technology	0.911
+402	MCHP	Microchip Technology	Information Technology	0.9111
+403	FANG	Diamondback Energy	Energy	0.911
 404	INTU	Intuit	Information Technology	0.9095
 405	DHI	D. R. Horton	Consumer Discretionary	0.9048
 406	JBHT	J.B. Hunt	Industrials	0.9016
@@ -469,7 +469,7 @@ rank	ticker	name	sector	RSL
 468	BA	Boeing	Industrials	0.8232
 469	LITE	Lumentum	Information Technology	0.8185
 470	FLEX	Flex Ltd.	Information Technology	0.8112
-471	STX	Seagate Technology	Information Technology	0.8079
+471	STX	Seagate Technology	Information Technology	0.8089
 472	RDDT	Reddit	Communication Services	0.8075
 473	FCX	Freeport-McMoRan	Materials	0.8073
 474	TPL	Texas Pacific Land Corporation	Energy	0.8042
