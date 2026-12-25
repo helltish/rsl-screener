@@ -1,0 +1,503 @@
+rank	ticker	name	sector	RSL
+1	MRNA	Moderna	Health Care	1.5591
+2	APP	AppLovin	Communication Services	1.3766
+3	PANW	Palo Alto Networks	Information Technology	1.353
+4	CHTR	Charter Communications	Communication Services	1.3467
+5	P	Everpure	Information Technology	1.3334
+6	BIIB	Biogen	Health Care	1.3019
+7	OKTA	Okta, Inc.	Information Technology	1.2895
+8	SN	SharkNinja	Consumer Discretionary	1.2866
+9	REGN	Regeneron Pharmaceuticals	Health Care	1.2788
+10	FTNT	Fortinet	Information Technology	1.2541
+11	CDW	CDW Corporation	Information Technology	1.2486
+12	DIS	Walt Disney Company (The)	Communication Services	1.248
+13	ANET	Arista Networks	Information Technology	1.2403
+14	IDXX	Idexx Laboratories	Health Care	1.2365
+15	PLTR	Palantir Technologies	Information Technology	1.2361
+16	CRL	Charles River Laboratories	Health Care	1.2286
+17	PTC	PTC Inc.	Information Technology	1.2143
+18	CBOE	Cboe Global Markets	Financials	1.2103
+19	CSCO	Cisco	Information Technology	1.2016
+20	MSI	Motorola Solutions	Information Technology	1.1982
+21	TKO	TKO Group Holdings	Communication Services	1.1945
+22	GEN	Gen Digital	Information Technology	1.1831
+23	CCI	Crown Castle	Real Estate	1.1785
+24	NDAQ	Nasdaq, Inc.	Financials	1.1779
+25	HCA	HCA Healthcare	Health Care	1.1769
+26	CVNA	Carvana	Consumer Discretionary	1.175
+27	IBM	IBM	Information Technology	1.1716
+28	MCK	McKesson	Health Care	1.1712
+29	BR	Broadridge Financial Solutions	Industrials	1.1671
+30	FOXA	Fox Corporation (Class A)	Communication Services	1.1664
+31	FOX	Fox Corporation (Class B)	Communication Services	1.1646
+32	LH	Labcorp	Health Care	1.1604
+33	V	Visa Inc.	Financials	1.16
+34	VRSN	Verisign	Information Technology	1.1596
+35	A	Agilent Technologies	Health Care	1.1581
+36	ROIV	Roivant Sciences	Health Care	1.158
+37	RVTY	Revvity	Health Care	1.1575
+38	DPZ	Domino's	Consumer Discretionary	1.1567
+39	MA	Mastercard	Financials	1.1553
+40	CPAY	Corpay	Financials	1.1546
+41	META	Meta Platforms	Communication Services	1.1544
+42	CME	CME Group	Financials	1.1544
+43	AMT	American Tower	Real Estate	1.1543
+44	CRWD	CrowdStrike	Information Technology	1.1536
+45	ICE	Intercontinental Exchange	Financials	1.1529
+46	TMO	Thermo Fisher Scientific	Health Care	1.1503
+47	ACN	Accenture	Information Technology	1.1498
+48	VLTO	Veralto	Industrials	1.1498
+49	ADP	Automatic Data Processing	Industrials	1.1472
+50	TYL	Tyler Technologies	Information Technology	1.1459
+51	BDX	Becton Dickinson	Health Care	1.1455
+52	RKT	Rocket Companies	Financials	1.1433
+53	PG	Procter & Gamble	Consumer Staples	1.1417
+54	WAT	Waters Corporation	Health Care	1.1399
+55	HPQ	HP Inc.	Information Technology	1.1392
+56	UHS	Universal Health Services	Health Care	1.1389
+57	CMCSA	Comcast	Communication Services	1.138
+58	DLTR	Dollar Tree	Consumer Staples	1.1369
+59	EW	Edwards Lifesciences	Health Care	1.1366
+60	AMGN	Amgen	Health Care	1.1364
+61	DRI	Darden Restaurants	Consumer Discretionary	1.1359
+62	GNRC	Generac	Industrials	1.1357
+63	CCL	Carnival Corporation	Consumer Discretionary	1.1346
+64	CAH	Cardinal Health	Health Care	1.1344
+65	CPRT	Copart	Industrials	1.1334
+66	MRSH	Marsh McLennan	Financials	1.1311
+67	DGX	Quest Diagnostics	Health Care	1.1306
+68	VRSK	Verisk Analytics	Industrials	1.1305
+69	MTD	Mettler Toledo	Health Care	1.125
+70	KR	Kroger	Consumer Staples	1.1232
+71	WELL	Welltower	Real Estate	1.122
+72	FFIV	F5, Inc.	Information Technology	1.1203
+73	LNG	Cheniere Energy	Energy	1.1195
+74	ALLE	Allegion	Industrials	1.1181
+75	LMT	Lockheed Martin	Industrials	1.1172
+76	TSN	Tyson Foods	Consumer Staples	1.1169
+77	COR	Cencora	Health Care	1.1169
+78	OMC	Omnicom Group	Communication Services	1.1159
+79	DHR	Danaher Corporation	Health Care	1.1153
+80	WTW	Willis Towers Watson	Financials	1.1138
+81	AJG	Arthur J. Gallagher & Co.	Financials	1.1133
+82	BRK-B	Berkshire Hathaway	Financials	1.1124
+83	VZ	Verizon	Communication Services	1.1109
+84	TRGP	Targa Resources	Energy	1.1105
+85	HII	Huntington Ingalls Industries	Industrials	1.1102
+86	AKAM	Akamai Technologies	Information Technology	1.1101
+87	GEHC	GE HealthCare	Health Care	1.11
+88	IQV	IQVIA	Health Care	1.1087
+89	AVGO	Broadcom	Information Technology	1.1084
+90	CTAS	Cintas	Industrials	1.1077
+91	ROP	Roper Technologies	Information Technology	1.1074
+92	ECHO	EchoStar	Communication Services	1.1072
+93	AWK	American Water Works	Utilities	1.1062
+94	MSCI	MSCI	Financials	1.1045
+95	UPS	United Parcel Service	Industrials	1.1043
+96	LDOS	Leidos	Industrials	1.1028
+97	GM	General Motors	Consumer Discretionary	1.1016
+98	NTAP	NetApp	Information Technology	1.1015
+99	LYV	Live Nation Entertainment	Communication Services	1.1008
+100	VTRS	Viatris	Health Care	1.1004
+101	ZTS	Zoetis	Health Care	1.0996
+102	CLX	Clorox	Consumer Staples	1.0988
+103	STE	Steris	Health Care	1.0986
+104	YUM	Yum! Brands	Consumer Discretionary	1.0985
+105	COST	Costco	Consumer Staples	1.0983
+106	EXR	Extra Space Storage	Real Estate	1.0977
+107	GILD	Gilead Sciences	Health Care	1.0968
+108	ZBH	Zimmer Biomet	Health Care	1.0962
+109	DG	Dollar General	Consumer Staples	1.0952
+110	MCD	McDonald's	Consumer Discretionary	1.0943
+111	ABNB	Airbnb	Consumer Discretionary	1.0943
+112	RSG	Republic Services	Industrials	1.0927
+113	NUE	Nucor	Materials	1.0925
+114	HAS	Hasbro	Consumer Discretionary	1.0921
+115	ABBV	AbbVie	Health Care	1.0901
+116	MPWR	Monolithic Power Systems	Information Technology	1.0889
+117	SPGI	S&P Global	Financials	1.0881
+118	NOC	Northrop Grumman	Industrials	1.0879
+119	DD	DuPont	Industrials	1.0867
+120	TSCO	Tractor Supply	Consumer Discretionary	1.086
+121	ULTA	Ulta Beauty	Consumer Discretionary	1.086
+122	HUM	Humana	Health Care	1.0858
+123	ISRG	Intuitive Surgical	Health Care	1.085
+124	TDG	TransDigm Group	Industrials	1.0835
+125	EXPD	Expeditors International	Industrials	1.0832
+126	LLY	Lilly (Eli)	Health Care	1.0825
+127	CHD	Church & Dwight	Consumer Staples	1.0814
+128	WMT	Walmart	Consumer Staples	1.0805
+129	CMG	Chipotle Mexican Grill	Consumer Discretionary	1.0804
+130	NXPI	NXP Semiconductors	Information Technology	1.0796
+131	MO	Altria	Consumer Staples	1.079
+132	MMM	3M	Industrials	1.0785
+133	RMD	ResMed	Health Care	1.0778
+134	AMZN	Amazon	Consumer Discretionary	1.0767
+135	FDS	FactSet	Financials	1.0744
+136	GE	GE Aerospace	Industrials	1.0724
+137	ECL	Ecolab	Materials	1.0721
+138	KMI	Kinder Morgan	Energy	1.0718
+139	BRO	Brown & Brown	Financials	1.0707
+140	SBAC	SBA Communications	Real Estate	1.0704
+141	EL	Estée Lauder Companies (The)	Consumer Staples	1.0695
+142	VEEV	Veeva Systems	Health Care	1.0682
+143	WEC	WEC Energy Group	Utilities	1.0676
+144	MAR	Marriott International	Consumer Discretionary	1.0667
+145	ED	Consolidated Edison	Utilities	1.066
+146	UDR	UDR, Inc.	Real Estate	1.065
+147	MLM	Martin Marietta Materials	Materials	1.0649
+148	BAX	Baxter International	Health Care	1.0646
+149	VMRK	Vivmark Residential	Real Estate	1.064
+150	AIZ	Assurant	Financials	1.0635
+151	FTV	Fortive	Industrials	1.0633
+152	WM	Waste Management	Industrials	1.0632
+153	TSLA	Tesla, Inc.	Consumer Discretionary	1.0628
+154	CASY	Casey's	Consumer Staples	1.062
+155	CEG	Constellation Energy	Utilities	1.0618
+156	EMR	Emerson Electric	Industrials	1.0608
+157	RTX	RTX Corporation	Industrials	1.0608
+158	SJM	J.M. Smucker Company (The)	Consumer Staples	1.0606
+159	COP	ConocoPhillips	Energy	1.0601
+160	GDDY	GoDaddy	Information Technology	1.0595
+161	GWW	W. W. Grainger	Industrials	1.0591
+162	IR	Ingersoll Rand	Industrials	1.0591
+163	HLT	Hilton Worldwide	Consumer Discretionary	1.0587
+164	URI	United Rentals	Industrials	1.0575
+165	ILMN	Illumina, Inc.	Health Care	1.0572
+166	PSX	Phillips 66	Energy	1.0561
+167	KO	Coca-Cola Company (The)	Consumer Staples	1.0556
+168	HON	Honeywell Technologies	Industrials	1.0555
+169	SWK	Stanley Black & Decker	Industrials	1.0552
+170	TEL	TE Connectivity	Information Technology	1.0551
+171	T	AT&T	Communication Services	1.0547
+172	CTSH	Cognizant	Information Technology	1.0542
+173	OKE	Oneok	Energy	1.0537
+174	SOLV	Solventum	Health Care	1.0531
+175	NCLH	Norwegian Cruise Line Holdings	Consumer Discretionary	1.0527
+176	CSGP	CoStar Group	Real Estate	1.0525
+177	RCL	Royal Caribbean Group	Consumer Discretionary	1.052
+178	WMB	Williams Companies	Energy	1.0518
+179	GD	General Dynamics	Industrials	1.0517
+180	EG	Everest Group	Financials	1.0515
+181	GPN	Global Payments	Financials	1.0502
+182	DUK	Duke Energy	Utilities	1.0494
+183	PSA	Public Storage	Real Estate	1.049
+184	ARES	Ares Management	Financials	1.0487
+185	ROL	Rollins, Inc.	Industrials	1.0485
+186	ALL	Allstate	Financials	1.0485
+187	WRB	W. R. Berkley Corporation	Financials	1.0483
+188	PWR	Quanta Services	Industrials	1.0479
+189	AAPL	Apple Inc.	Information Technology	1.0476
+190	PEP	PepsiCo	Consumer Staples	1.0474
+191	MDT	Medtronic	Health Care	1.0474
+192	EQIX	Equinix	Real Estate	1.0471
+193	TDY	Teledyne Technologies	Information Technology	1.047
+194	VMC	Vulcan Materials Company	Materials	1.0462
+195	VTR	Ventas	Real Estate	1.0456
+196	LOW	Lowe's	Consumer Discretionary	1.044
+197	WST	West Pharmaceutical Services	Health Care	1.0438
+198	FAST	Fastenal	Industrials	1.0434
+199	PGR	Progressive Corporation	Financials	1.0432
+200	ABT	Abbott Laboratories	Health Care	1.043
+201	CL	Colgate-Palmolive	Consumer Staples	1.0429
+202	TXN	Texas Instruments	Information Technology	1.0429
+203	KIM	Kimco Realty	Real Estate	1.0414
+204	VLO	Valero Energy	Energy	1.041
+205	BSX	Boston Scientific	Health Care	1.0409
+206	PNR	Pentair	Industrials	1.0402
+207	DOC	Healthpeak Properties	Real Estate	1.0402
+208	CVX	Chevron Corporation	Energy	1.0399
+209	SBUX	Starbucks	Consumer Discretionary	1.0395
+210	BLK	BlackRock	Financials	1.0392
+211	SWKS	Skyworks Solutions	Information Technology	1.0385
+212	VST	Vistra Corp.	Utilities	1.0385
+213	SO	Southern Company	Utilities	1.0378
+214	NDSN	Nordson Corporation	Industrials	1.0375
+215	PYPL	PayPal	Financials	1.0374
+216	BBY	Best Buy	Consumer Discretionary	1.0365
+217	GRMN	Garmin	Consumer Discretionary	1.0358
+218	LHX	L3Harris	Industrials	1.0357
+219	BALL	Ball Corporation	Materials	1.0356
+220	XEL	Xcel Energy	Utilities	1.0356
+221	SPG	Simon Property Group	Real Estate	1.0353
+222	J	Jacobs Solutions	Industrials	1.0344
+223	CB	Chubb Limited	Financials	1.0342
+224	TRV	Travelers Companies (The)	Financials	1.0325
+225	FERG	Ferguson Enterprises	Industrials	1.0288
+226	TGT	Target Corporation	Consumer Staples	1.0285
+227	CINF	Cincinnati Financial	Financials	1.0281
+228	PEG	Public Service Enterprise Group	Utilities	1.0262
+229	TRMB	Trimble Inc.	Information Technology	1.0261
+230	KDP	Keurig Dr Pepper	Consumer Staples	1.0259
+231	HWM	Howmet Aerospace	Industrials	1.0246
+232	ACGL	Arch Capital Group	Financials	1.0238
+233	SHW	Sherwin-Williams	Materials	1.0235
+234	PPG	PPG Industries	Materials	1.0233
+235	MDLZ	Mondelez International	Consumer Staples	1.023
+236	CMS	CMS Energy	Utilities	1.022
+237	ERIE	Erie Indemnity	Financials	1.021
+238	WAB	Wabtec	Industrials	1.0207
+239	LIN	Linde plc	Materials	1.0206
+240	D	Dominion Energy	Utilities	1.019
+241	EVRG	Evergy	Utilities	1.0189
+242	AEE	Ameren	Utilities	1.0188
+243	EOG	EOG Resources	Energy	1.0184
+244	LNT	Alliant Energy	Utilities	1.0183
+245	TMUS	T-Mobile US	Communication Services	1.0183
+246	ITW	Illinois Tool Works	Industrials	1.0181
+247	DTE	DTE Energy	Utilities	1.0181
+248	NSC	Norfolk Southern	Industrials	1.0179
+249	MAS	Masco	Industrials	1.0173
+250	ES	Eversource Energy	Utilities	1.0173
+251	KHC	Kraft Heinz	Consumer Staples	1.0172
+252	HD	Home Depot (The)	Consumer Discretionary	1.0165
+253	ESS	Essex Property Trust	Real Estate	1.0163
+254	EIX	Edison International	Utilities	1.0156
+255	VRTX	Vertex Pharmaceuticals	Health Care	1.0146
+256	AVY	Avery Dennison	Materials	1.0144
+257	STZ	Constellation Brands	Consumer Staples	1.0142
+258	O	Realty Income	Real Estate	1.014
+259	HSY	Hershey Company (The)	Consumer Staples	1.0123
+260	CBRE	CBRE Group	Real Estate	1.0123
+261	AOS	A. O. Smith	Industrials	1.012
+262	JKHY	Jack Henry & Associates	Financials	1.0116
+263	HST	Host Hotels & Resorts	Real Estate	1.0115
+264	RL	Ralph Lauren Corporation	Consumer Discretionary	1.0114
+265	NI	NiSource	Utilities	1.0114
+266	NEE	NextEra Energy	Utilities	1.0107
+267	CNP	CenterPoint Energy	Utilities	1.0103
+268	TPR	Tapestry, Inc.	Consumer Discretionary	1.0097
+269	MCO	Moody's Corporation	Financials	1.0091
+270	INVH	Invitation Homes	Real Estate	1.009
+271	BF-B	Brown–Forman	Consumer Staples	1.0089
+272	IEX	IDEX Corporation	Industrials	1.0087
+273	ORLY	O'Reilly Automotive	Consumer Discretionary	1.0087
+274	JBL	Jabil	Information Technology	1.0085
+275	IRM	Iron Mountain	Real Estate	1.0081
+276	PAYX	Paychex	Industrials	1.0073
+277	XOM	ExxonMobil	Energy	1.007
+278	EFX	Equifax	Industrials	1.0064
+279	AEP	American Electric Power	Utilities	1.0063
+280	UNP	Union Pacific Corporation	Industrials	1.006
+281	AON	Aon plc	Financials	1.0058
+282	PCG	PG&E Corporation	Utilities	1.0055
+283	AME	Ametek	Industrials	1.0055
+284	FDX	FedEx	Industrials	1.004
+285	DAL	Delta Air Lines	Industrials	1.004
+286	HSIC	Henry Schein	Health Care	1.003
+287	MRK	Merck & Co.	Health Care	1.0028
+288	CSX	CSX Corporation	Industrials	1.0021
+289	AIG	American International Group	Financials	1.002
+290	MAA	Mid-America Apartment Communities	Real Estate	1.0015
+291	DE	Deere & Company	Industrials	1.0013
+292	PLD	Prologis	Real Estate	1.0006
+293	AZO	AutoZone	Consumer Discretionary	0.9996
+294	ETR	Entergy	Utilities	0.9987
+295	SKYD	Skydance	Communication Services	0.9984
+296	APA	APA Corporation	Energy	0.9982
+297	EXC	Exelon	Utilities	0.9981
+298	LUV	Southwest Airlines	Industrials	0.998
+299	DXCM	Dexcom	Health Care	0.9978
+300	MPC	Marathon Petroleum	Energy	0.9974
+301	PH	Parker Hannifin	Industrials	0.9974
+302	HONA	Honeywell Aerospace	Industrials	0.9958
+303	APD	Air Products	Materials	0.995
+304	CPT	Camden Property Trust	Real Estate	0.9943
+305	ATO	Atmos Energy	Utilities	0.9938
+306	FE	FirstEnergy	Utilities	0.993
+307	OTIS	Otis Worldwide	Industrials	0.9926
+308	F	Ford Motor Company	Consumer Discretionary	0.9919
+309	BXP	BXP, Inc.	Real Estate	0.9911
+310	VICI	Vici Properties	Real Estate	0.9907
+311	PNW	Pinnacle West Capital	Utilities	0.9906
+312	JCI	Johnson Controls	Industrials	0.9905
+313	TXT	Textron	Industrials	0.9902
+314	PFE	Pfizer	Health Care	0.9888
+315	SNPS	Synopsys	Information Technology	0.9882
+316	KMB	Kimberly-Clark	Consumer Staples	0.9879
+317	NRG	NRG Energy	Utilities	0.9858
+318	PODD	Insulet Corporation	Health Care	0.9847
+319	APH	Amphenol	Information Technology	0.9845
+320	NEM	Newmont	Materials	0.9843
+321	REG	Regency Centers	Real Estate	0.9836
+322	TJX	TJX Companies	Consumer Discretionary	0.983
+323	JNJ	Johnson & Johnson	Health Care	0.9825
+324	MSFT	Microsoft	Information Technology	0.9824
+325	ZBRA	Zebra Technologies	Information Technology	0.9818
+326	PM	Philip Morris International	Consumer Staples	0.9818
+327	IT	Gartner	Information Technology	0.9791
+328	CNC	Centene Corporation	Health Care	0.9781
+329	FISV	Fiserv	Financials	0.9781
+330	DLR	Digital Realty	Real Estate	0.978
+331	HPE	Hewlett Packard Enterprise	Information Technology	0.9764
+332	MNST	Monster Beverage	Consumer Staples	0.976
+333	SYY	Sysco	Consumer Staples	0.9759
+334	MKC	McCormick & Company	Consumer Staples	0.9744
+335	AFL	Aflac	Financials	0.9725
+336	DOV	Dover Corporation	Industrials	0.9721
+337	ELV	Elevance Health	Health Care	0.9718
+338	PPL	PPL Corporation	Utilities	0.9711
+339	KKR	KKR & Co.	Financials	0.9704
+340	SCHW	Charles Schwab Corporation	Financials	0.9702
+341	PKG	Packaging Corporation of America	Materials	0.97
+342	CHRW	C.H. Robinson	Industrials	0.9683
+343	NWS	News Corp (Class B)	Communication Services	0.9683
+344	FRT	Federal Realty Investment Trust	Real Estate	0.9682
+345	EXE	Expand Energy	Energy	0.9669
+346	DVN	Devon Energy	Energy	0.9669
+347	SYK	Stryker Corporation	Health Care	0.9658
+348	IVZ	Invesco	Financials	0.9652
+349	HUBB	Hubbell Incorporated	Industrials	0.9652
+350	MET	MetLife	Financials	0.9648
+351	INCY	Incyte	Health Care	0.964
+352	QCOM	Qualcomm	Information Technology	0.964
+353	HIG	Hartford (The)	Financials	0.9637
+354	APO	Apollo Global Management	Financials	0.9631
+355	L	Loews Corporation	Financials	0.9629
+356	IBKR	Interactive Brokers	Financials	0.9624
+357	PRU	Prudential Financial	Financials	0.9623
+358	FDXF	FedEx Freight	Industrials	0.9594
+359	GPC	Genuine Parts Company	Consumer Discretionary	0.9566
+360	NWSA	News Corp (Class A)	Communication Services	0.9566
+361	SRE	Sempra	Utilities	0.956
+362	WFC	Wells Fargo	Financials	0.9554
+363	UAL	United Airlines Holdings	Industrials	0.9548
+364	AMCR	Amcor	Materials	0.9544
+365	IFF	International Flavors & Fragrances	Materials	0.9526
+366	BEN	Franklin Resources	Financials	0.952
+367	CRH	CRH plc	Materials	0.9509
+368	ADI	Analog Devices	Information Technology	0.9499
+369	KEYS	Keysight Technologies	Information Technology	0.9499
+370	XYZ	Block, Inc.	Financials	0.9485
+371	STLD	Steel Dynamics	Materials	0.9479
+372	AXP	American Express	Financials	0.9478
+373	AXON	Axon Enterprise	Industrials	0.9477
+374	WDAY	Workday, Inc.	Information Technology	0.9475
+375	AMP	Ameriprise Financial	Financials	0.947
+376	CI	Cigna	Health Care	0.9468
+377	BX	Blackstone Inc.	Financials	0.9466
+378	SLB	Schlumberger	Energy	0.9458
+379	TTWO	Take-Two Interactive	Communication Services	0.9455
+380	BNY	BNY Mellon	Financials	0.9441
+381	ROK	Rockwell Automation	Industrials	0.9431
+382	PCAR	Paccar	Industrials	0.9423
+383	EME	Emcor	Industrials	0.9417
+384	NFLX	Netflix	Communication Services	0.9413
+385	RJF	Raymond James Financial	Financials	0.9412
+386	EQT	EQT Corporation	Energy	0.9411
+387	HAL	Halliburton	Energy	0.9407
+388	ADSK	Autodesk	Information Technology	0.9403
+389	SNA	Snap-on	Industrials	0.9395
+390	AMD	Advanced Micro Devices	Information Technology	0.9393
+391	DASH	DoorDash	Consumer Discretionary	0.9354
+392	BE	Bloom Energy	Industrials	0.9347
+393	CF	CF Industries	Materials	0.9329
+394	OXY	Occidental Petroleum	Energy	0.9326
+395	INTU	Intuit	Information Technology	0.9265
+396	FANG	Diamondback Energy	Energy	0.9261
+397	JPM	JPMorgan Chase	Financials	0.9249
+398	XYL	Xylem Inc.	Industrials	0.9247
+399	BMY	Bristol Myers Squibb	Health Care	0.9238
+400	COHR	Coherent Corp.	Information Technology	0.9227
+401	WYNN	Wynn Resorts	Consumer Discretionary	0.9221
+402	MCHP	Microchip Technology	Information Technology	0.9205
+403	ALGN	Align Technology	Health Care	0.9192
+404	PHM	PulteGroup	Consumer Discretionary	0.9192
+405	COO	Cooper Companies (The)	Health Care	0.9173
+406	ORCL	Oracle Corporation	Information Technology	0.9103
+407	PFG	Principal Financial Group	Financials	0.9102
+408	STT	State Street Corporation	Financials	0.9077
+409	DHI	D. R. Horton	Consumer Discretionary	0.9077
+410	UNH	UnitedHealth Group	Health Care	0.9035
+411	SW	Smurfit Westrock	Materials	0.9024
+412	JBHT	J.B. Hunt	Industrials	0.9019
+413	TROW	T. Rowe Price	Financials	0.9
+414	NTRS	Northern Trust	Financials	0.9
+415	WY	Weyerhaeuser	Real Estate	0.8998
+416	GOOGL	Alphabet Inc. (Class A)	Communication Services	0.8988
+417	ODFL	Old Dominion	Industrials	0.8979
+418	USB	U.S. Bancorp	Financials	0.8974
+419	ON	ON Semiconductor	Information Technology	0.8956
+420	GOOG	Alphabet Inc. (Class C)	Communication Services	0.8948
+421	TT	Trane Technologies	Industrials	0.8946
+422	LULU	Lululemon Athletica	Consumer Discretionary	0.8941
+423	BKNG	Booking Holdings	Consumer Discretionary	0.8915
+424	EBAY	eBay Inc.	Consumer Discretionary	0.891
+425	DOW	Dow Inc.	Materials	0.8907
+426	LVS	Las Vegas Sands	Consumer Discretionary	0.8891
+427	FITB	Fifth Third Bancorp	Financials	0.889
+428	GIS	General Mills	Consumer Staples	0.8873
+429	TFC	Truist Financial	Financials	0.8872
+430	BKR	Baker Hughes	Energy	0.8857
+431	C	Citigroup	Financials	0.8823
+432	NKE	Nike, Inc.	Consumer Discretionary	0.8822
+433	GEV	GE Vernova	Industrials	0.8817
+434	UBER	Uber	Industrials	0.8815
+435	LII	Lennox International	Industrials	0.8813
+436	PNC	PNC Financial Services	Financials	0.8798
+437	SYF	Synchrony Financial	Financials	0.8785
+438	MGM	MGM Resorts	Consumer Discretionary	0.8779
+439	CVS	CVS Health	Health Care	0.8754
+440	DVA	DaVita	Health Care	0.8749
+441	ADBE	Adobe Inc.	Information Technology	0.8734
+442	CARR	Carrier Global	Industrials	0.8722
+443	DECK	Deckers Brands	Consumer Discretionary	0.8692
+444	GS	Goldman Sachs	Financials	0.869
+445	SMCI	Supermicro	Information Technology	0.8679
+446	KEY	KeyCorp	Financials	0.8669
+447	RF	Regions Financial Corporation	Financials	0.8649
+448	COF	Capital One	Financials	0.8631
+449	BAC	Bank of America	Financials	0.8618
+450	MS	Morgan Stanley	Financials	0.8608
+451	ETN	Eaton Corporation	Industrials	0.8587
+452	HBAN	Huntington Bancshares	Financials	0.8583
+453	IP	International Paper	Materials	0.8574
+454	EXPE	Expedia Group	Consumer Discretionary	0.8573
+455	CDNS	Cadence Design Systems	Information Technology	0.8571
+456	Q	Qnity Electronics	Information Technology	0.8571
+457	ROST	Ross Stores	Consumer Discretionary	0.8556
+458	GL	Globe Life	Financials	0.8547
+459	MTB	M&T Bank	Financials	0.8545
+460	HRL	Hormel Foods	Consumer Staples	0.8523
+461	CFG	Citizens Financial Group	Financials	0.8496
+462	DDOG	Datadog	Information Technology	0.8492
+463	DELL	Dell Technologies	Information Technology	0.849
+464	MU	Micron Technology	Information Technology	0.8473
+465	WDC	Western Digital	Information Technology	0.8462
+466	CMI	Cummins	Industrials	0.8386
+467	BG	Bunge Global	Consumer Staples	0.8357
+468	BA	Boeing	Industrials	0.8304
+469	FLEX	Flex Ltd.	Information Technology	0.8158
+470	TPL	Texas Pacific Land Corporation	Energy	0.8156
+471	APTV	Aptiv	Consumer Discretionary	0.8126
+472	ADM	Archer Daniels Midland	Consumer Staples	0.8115
+473	RDDT	Reddit	Communication Services	0.8086
+474	STX	Seagate Technology	Information Technology	0.8062
+475	LITE	Lumentum	Information Technology	0.8058
+476	FCX	Freeport-McMoRan	Materials	0.8035
+477	LYB	LyondellBasell	Materials	0.8031
+478	HOOD	Robinhood Markets	Financials	0.8023
+479	NVR	NVR, Inc.	Consumer Discretionary	0.7997
+480	TWLO	Twilio	Information Technology	0.7951
+481	FIX	Comfort Systems USA	Industrials	0.7932
+482	FSLR	First Solar	Information Technology	0.7827
+483	CAT	Caterpillar Inc.	Industrials	0.7779
+484	WSM	Williams-Sonoma, Inc.	Consumer Discretionary	0.7749
+485	LEN	Lennar	Consumer Discretionary	0.7716
+486	CRM	Salesforce	Information Technology	0.7708
+487	KLAC	KLA Corporation	Information Technology	0.7687
+488	VRT	Vertiv	Industrials	0.7652
+489	MRVL	Marvell Technology	Information Technology	0.764
+490	ALB	Albemarle Corporation	Materials	0.7626
+491	CIEN	Ciena	Information Technology	0.7562
+492	GLW	Corning Inc.	Information Technology	0.7423
+493	NVDA	Nvidia	Information Technology	0.7222
+494	FIS	Fidelity National Information Services	Financials	0.719
+495	NOW	ServiceNow	Information Technology	0.6965
+496	FICO	Fair Isaac	Information Technology	0.6955
+497	COIN	Coinbase	Financials	0.6683
+498	TER	Teradyne	Information Technology	0.6648
+499	AMAT	Applied Materials	Information Technology	0.6571
+500	LRCX	Lam Research	Information Technology	0.6439
+501	INTC	Intel	Information Technology	0.6361
+502	SNDK	Sandisk	Information Technology	0.5221
