@@ -107,20 +107,20 @@ rank	ticker	name	sector	RSL
 106	HUM	Humana	Health Care	1.096
 107	EXR	Extra Space Storage	Real Estate	1.096
 108	MPWR	Monolithic Power Systems	Information Technology	1.0958
-109	LDOS	Leidos	Industrials	1.0917
-110	STE	Steris	Health Care	1.0916
-111	MMM	3M	Industrials	1.0906
-112	ABBV	AbbVie	Health Care	1.0904
-113	GM	General Motors	Consumer Discretionary	1.0903
-114	ZBH	Zimmer Biomet	Health Care	1.0884
-115	TDG	TransDigm Group	Industrials	1.0884
-116	LYV	Live Nation Entertainment	Communication Services	1.0874
-117	VTRS	Viatris	Health Care	1.0874
-118	SPGI	S&P Global	Financials	1.0874
-119	EXPD	Expeditors International	Industrials	1.0855
-120	YUM	Yum! Brands	Consumer Discretionary	1.0836
-121	NOC	Northrop Grumman	Industrials	1.0831
-122	MO	Altria	Consumer Staples	1.0802
+109	MO	Altria	Consumer Staples	1.0957
+110	LDOS	Leidos	Industrials	1.0917
+111	STE	Steris	Health Care	1.0916
+112	MMM	3M	Industrials	1.0906
+113	ABBV	AbbVie	Health Care	1.0904
+114	GM	General Motors	Consumer Discretionary	1.0903
+115	ZBH	Zimmer Biomet	Health Care	1.0884
+116	TDG	TransDigm Group	Industrials	1.0884
+117	LYV	Live Nation Entertainment	Communication Services	1.0874
+118	VTRS	Viatris	Health Care	1.0874
+119	SPGI	S&P Global	Financials	1.0874
+120	EXPD	Expeditors International	Industrials	1.0855
+121	YUM	Yum! Brands	Consumer Discretionary	1.0836
+122	NOC	Northrop Grumman	Industrials	1.0831
 123	FDS	FactSet	Financials	1.0797
 124	ISRG	Intuitive Surgical	Health Care	1.0796
 125	ABNB	Airbnb	Consumer Discretionary	1.0792
@@ -132,9 +132,9 @@ rank	ticker	name	sector	RSL
 131	AMZN	Amazon	Consumer Discretionary	1.0747
 132	MAR	Marriott International	Consumer Discretionary	1.0733
 133	SBAC	SBA Communications	Real Estate	1.0718
-134	BRO	Brown & Brown	Financials	1.0709
-135	NTAP	NetApp	Information Technology	1.0705
-136	GE	GE Aerospace	Industrials	1.0697
+134	GE	GE Aerospace	Industrials	1.0711
+135	BRO	Brown & Brown	Financials	1.0709
+136	NTAP	NetApp	Information Technology	1.0705
 137	CMG	Chipotle Mexican Grill	Consumer Discretionary	1.0694
 138	ECL	Ecolab	Materials	1.0691
 139	COP	ConocoPhillips	Energy	1.0691
@@ -215,15 +215,15 @@ rank	ticker	name	sector	RSL
 214	ABT	Abbott Laboratories	Health Care	1.0367
 215	CL	Colgate-Palmolive	Consumer Staples	1.0361
 216	CB	Chubb Limited	Financials	1.0357
-217	WST	West Pharmaceutical Services	Health Care	1.0342
-218	VST	Vistra Corp.	Utilities	1.034
-219	FERG	Ferguson Enterprises	Industrials	1.0333
-220	TRV	Travelers Companies (The)	Financials	1.0328
-221	CINF	Cincinnati Financial	Financials	1.0314
-222	LHX	L3Harris	Industrials	1.0308
-223	MDLZ	Mondelez International	Consumer Staples	1.0293
-224	PYPL	PayPal	Financials	1.0287
-225	XEL	Xcel Energy	Utilities	1.0281
+217	XEL	Xcel Energy	Utilities	1.0357
+218	WST	West Pharmaceutical Services	Health Care	1.0342
+219	VST	Vistra Corp.	Utilities	1.034
+220	FERG	Ferguson Enterprises	Industrials	1.0333
+221	TRV	Travelers Companies (The)	Financials	1.0328
+222	CINF	Cincinnati Financial	Financials	1.0314
+223	LHX	L3Harris	Industrials	1.0308
+224	MDLZ	Mondelez International	Consumer Staples	1.0293
+225	PYPL	PayPal	Financials	1.0287
 226	RCL	Royal Caribbean Group	Consumer Discretionary	1.028
 227	J	Jacobs Solutions	Industrials	1.0275
 228	NDSN	Nordson Corporation	Industrials	1.0275
@@ -240,24 +240,24 @@ rank	ticker	name	sector	RSL
 239	NCLH	Norwegian Cruise Line Holdings	Consumer Discretionary	1.0225
 240	EOG	EOG Resources	Energy	1.0222
 241	D	Dominion Energy	Utilities	1.022
-242	HST	Host Hotels & Resorts	Real Estate	1.0206
-243	RL	Ralph Lauren Corporation	Consumer Discretionary	1.0202
-244	ORLY	O'Reilly Automotive	Consumer Discretionary	1.0192
-245	ES	Eversource Energy	Utilities	1.0187
-246	EIX	Edison International	Utilities	1.0185
-247	FDX	FedEx	Industrials	1.0184
-248	TPR	Tapestry, Inc.	Consumer Discretionary	1.0184
-249	KHC	Kraft Heinz	Consumer Staples	1.018
-250	WAB	Wabtec	Industrials	1.0174
-251	EVRG	Evergy	Utilities	1.0174
-252	LNT	Alliant Energy	Utilities	1.0173
-253	SHW	Sherwin-Williams	Materials	1.0169
-254	O	Realty Income	Real Estate	1.0168
-255	AEE	Ameren	Utilities	1.0164
-256	SKYD	Skydance	Communication Services	1.0161
+242	SKYD	Skydance	Communication Services	1.0219
+243	HST	Host Hotels & Resorts	Real Estate	1.0206
+244	RL	Ralph Lauren Corporation	Consumer Discretionary	1.0202
+245	ORLY	O'Reilly Automotive	Consumer Discretionary	1.0192
+246	ES	Eversource Energy	Utilities	1.0187
+247	EIX	Edison International	Utilities	1.0185
+248	FDX	FedEx	Industrials	1.0184
+249	TPR	Tapestry, Inc.	Consumer Discretionary	1.0184
+250	KHC	Kraft Heinz	Consumer Staples	1.018
+251	WAB	Wabtec	Industrials	1.0174
+252	EVRG	Evergy	Utilities	1.0174
+253	LNT	Alliant Energy	Utilities	1.0173
+254	SHW	Sherwin-Williams	Materials	1.0169
+255	O	Realty Income	Real Estate	1.0168
+256	AEE	Ameren	Utilities	1.0164
 257	DTE	DTE Energy	Utilities	1.0159
 258	ESS	Essex Property Trust	Real Estate	1.0158
-259	TRMB	Trimble Inc.	Information Technology	1.0157
+259	TRMB	Trimble Inc.	Information Technology	1.0158
 260	PAYX	Paychex	Industrials	1.015
 261	UNP	Union Pacific Corporation	Industrials	1.0148
 262	JKHY	Jack Henry & Associates	Financials	1.0145
@@ -319,29 +319,29 @@ rank	ticker	name	sector	RSL
 318	REG	Regency Centers	Real Estate	0.9875
 319	JNJ	Johnson & Johnson	Health Care	0.9871
 320	SYY	Sysco	Consumer Staples	0.9864
-321	FISV	Fiserv	Financials	0.9849
-322	PODD	Insulet Corporation	Health Care	0.9844
-323	DLR	Digital Realty	Real Estate	0.9844
-324	KMB	Kimberly-Clark	Consumer Staples	0.9834
-325	ELV	Elevance Health	Health Care	0.9784
-326	CNC	Centene Corporation	Health Care	0.978
-327	DOV	Dover Corporation	Industrials	0.978
-328	AFL	Aflac	Financials	0.9774
-329	NEM	Newmont	Materials	0.9772
-330	F	Ford Motor Company	Consumer Discretionary	0.977
-331	SNPS	Synopsys	Information Technology	0.9766
-332	MKC	McCormick & Company	Consumer Staples	0.976
-333	MSFT	Microsoft	Information Technology	0.9749
-334	APO	Apollo Global Management	Financials	0.9746
-335	IT	Gartner	Information Technology	0.9738
-336	FRT	Federal Realty Investment Trust	Real Estate	0.9736
-337	MNST	Monster Beverage	Consumer Staples	0.9727
-338	PPL	PPL Corporation	Utilities	0.9727
-339	NRG	NRG Energy	Utilities	0.9722
-340	HUBB	Hubbell Incorporated	Industrials	0.9719
-341	CHRW	C.H. Robinson	Industrials	0.9705
-342	MET	MetLife	Financials	0.9704
-343	PKG	Packaging Corporation of America	Materials	0.9693
+321	MKC	McCormick & Company	Consumer Staples	0.9863
+322	FISV	Fiserv	Financials	0.9849
+323	PODD	Insulet Corporation	Health Care	0.9844
+324	DLR	Digital Realty	Real Estate	0.9844
+325	KMB	Kimberly-Clark	Consumer Staples	0.9834
+326	ELV	Elevance Health	Health Care	0.9784
+327	CNC	Centene Corporation	Health Care	0.978
+328	DOV	Dover Corporation	Industrials	0.978
+329	AFL	Aflac	Financials	0.9774
+330	NEM	Newmont	Materials	0.9772
+331	F	Ford Motor Company	Consumer Discretionary	0.977
+332	SNPS	Synopsys	Information Technology	0.9766
+333	PKG	Packaging Corporation of America	Materials	0.9756
+334	MSFT	Microsoft	Information Technology	0.9749
+335	APO	Apollo Global Management	Financials	0.9746
+336	IT	Gartner	Information Technology	0.9738
+337	FRT	Federal Realty Investment Trust	Real Estate	0.9736
+338	MNST	Monster Beverage	Consumer Staples	0.9727
+339	PPL	PPL Corporation	Utilities	0.9727
+340	NRG	NRG Energy	Utilities	0.9722
+341	HUBB	Hubbell Incorporated	Industrials	0.9719
+342	CHRW	C.H. Robinson	Industrials	0.9705
+343	MET	MetLife	Financials	0.9704
 344	HIG	Hartford (The)	Financials	0.9682
 345	KKR	KKR & Co.	Financials	0.9679
 346	PRU	Prudential Financial	Financials	0.9676
@@ -464,7 +464,7 @@ rank	ticker	name	sector	RSL
 463	DDOG	Datadog	Information Technology	0.84
 464	SMCI	Supermicro	Information Technology	0.8394
 465	CMI	Cummins	Industrials	0.8352
-466	MU	Micron Technology	Information Technology	0.834
+466	MU	Micron Technology	Information Technology	0.8342
 467	BA	Boeing	Industrials	0.8297
 468	TPL	Texas Pacific Land Corporation	Energy	0.8258
 469	ADM	Archer Daniels Midland	Consumer Staples	0.8236
